@@ -1,0 +1,18 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# OpenCore logs / panic logs
+opencore-*.txt
+*.log
+*.panic
+
+# Local archives
+*.zip
+*.rar
+*.7z
+
+# Personal variants
+config.local.plist
+config.personal.plist
